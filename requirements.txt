@@ -1,0 +1,26 @@
+# Core dependencies
+pandas>=2.0.0
+openpyxl>=3.1.0
+xlrd>=2.0.0
+
+# LLM integration
+litellm>=1.0.0
+pydantic>=2.0.0
+
+# Environment management
+python-dotenv>=1.0.0
+
+# Progress tracking
+tqdm>=4.65.0
+
+# Document extraction (GDPR assignment)
+PyPDF2>=3.0.0
+python-docx>=0.8.11
+
+# Testing
+#pytest>=7.0.0
+#pytest-asyncio>=0.21.0
+
+# Presentation
+python-pptx>=0.6.21
+
